@@ -82,8 +82,6 @@ I am a Software Engineer focused on the intersection of **Modern LLM Orchestrati
 <ol>
 <li>📝 Committed to in a private repository</li>
 <li>📝 Committed to in a private repository</li>
-<li>📝 Committed to in a private repository</li>
-<li>📝 Committed to in a private repository</li>
 </ol>
 <!--END_SECTION:activity-->
     </div>
